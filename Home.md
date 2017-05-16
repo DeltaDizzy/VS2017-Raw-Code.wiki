@@ -1,3 +1,3 @@
 # Welcome to DeltaDizzy's VS2017 Code Snips wiki!
 
-This is where I keep my Raw C# code from my projects.You can download it bu using the clone button, just click it and then "Download ZIP". Right now It's just My random number generator Scripts.
+This is where I keep my Raw C# code from my projects.You can download it bu using the clone button, just click it and then "Download ZIP". Right now It's just My random number generator Scripts. You WILL need an C# IDE to run the scripts I'll provide a .exe for the people too scared(or mac and liux users, people who don't have enough space, or who have Windows 7) to get one. Visual Studio Community is the one I use, and It's free! I think there's a version for mac, too. 
