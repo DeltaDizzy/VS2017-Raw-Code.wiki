@@ -1,0 +1,4 @@
+# For and While and Raw Random Scripts
+
+I have 3 Random number generators. One that uses a while loop, one tha uses a for loop, an one that uses both for demonstration or education purposes. For more information on For and While loops, go to the C#
+ documentation, located [[https://docs.microsoft.com/en-us/dotnet/articles/csharp/language-reference/keywords/for][Here]] for For loops, and [[https://docs.microsoft.com/en-us/dotnet/articles/csharp/language-reference/keywords/while][Here]] for While loops. Each script uses it's respective loop to find 5 random numbers between 0 and 9, and diplays each on a command prompt.
